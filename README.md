@@ -1,25 +1,24 @@
-# Título do Projeto
+# Agenda Chronos
 
 `CURSO: Sistemas de Informação`
 
 `DISCIPLINA: Projeto - Aplicações Web`
 
 `SEMESTRE: 1º`
-
-Descrever resumidamente, em um ou dois parágrafos, o projeto que está sendo desenvolvido.
+Com o avanço das tecnologias de informação e comunicação, tornou-se essencial desenvolver soluções que auxiliem na gestão do tempo e na organização das atividades do cotidiano. Nesse cenário, surge a proposta de uma agenda inteligente, um sistema capaz de ir além das agendas digitais tradicionais, integrando recursos de inteligência artificial, notificações automatizadas e sincronização com diferentes dispositivos e serviços.
 
 ## Integrantes
 
-* Nome completo do aluno 1
-* Nome completo do aluno 2
-* Nome completo do aluno 3
-* Nome completo do aluno 4
-* Nome completo do aluno 5
+* Lucas Oliveira Muzzi
+* Diego Hugo Teixeira dos Santos
+* Paulo Henrique Emanuel Caetano Assis
+* Jennifer Eduarda Vieira Daleffi
 
 
 ## Orientador
 
-* Nome completo do professor 1
+* Alisson Rabelo Arantes
+
 
 # Planejamento
 
