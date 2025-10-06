@@ -1,42 +1,31 @@
 # Programação de Funcionalidades
 
-Implementação do sistema descritas por meio dos requisitos funcionais e/ou não funcionais. Deve relacionar os requisitos atendidos os artefatos criados (código fonte) além das estruturas de dados utilizadas e as instruções para acesso e verificação da implementação que deve estar funcional no ambiente de hospedagem.
+## ✅ Requisitos Atendidos
 
-Para cada requisito funcional, pode ser entregue um artefato desse tipo.
+As tabelas a seguir apresentam os **Requisitos Funcionais** e **Não Funcionais**, relacionando o escopo do projeto com os artefatos criados.
 
-O professor Rommel Carneiro apresenta alguns exemplos prontos para serem utilizados como referência:
-- Login do sistema: [https://repl.it/@rommelpuc/LoginApp](https://repl.it/@rommelpuc/LoginApp) 
-- Cadastro de Contatos: [https://repl.it/@rommelpuc/Cadastro-de-Contatos](https://repl.it/@rommelpuc/Cadastro-de-Contatos)
+### 🔹 Requisitos Funcionais
 
+|ID    | Descrição do Requisito  | Prioridade | 
+|------|-----------------------------------------|----| 
+ | RF-01 | Disponibilizar uma visualização de calendário ou lista ou kanban. Ainda que existam ferramentas como Google Agenda| Alta | 
+ | RF-02 | Permitir o registro, edição e exclusão de notas ou atividades. | Alta | 
+ | RF-03 | Possibilitar a consulta de notas e atividades em dias anteriores e futuros.  | Alta | 
+ | RF-04 | Possuir um sistema de metas, para incentivar o engajamento do usuário  | Média | 
+ | RF-05 |Permitir a edição e exclusão de notas e atividades cadastradas.  | Média | 
+ | RF-06 | Disponibilizar uma tela de análise com visualizações de acompanhamento de atividade. | Média |
 
-> **Links Úteis**:
->
-> - [Trabalhando com HTML5 Local Storage e JSON](https://www.devmedia.com.br/trabalhando-com-html5-local-storage-e-json/29045)
-> - [JSON Tutorial](https://www.w3resource.com/JSON)
-> - [JSON Data Set Sample](https://opensource.adobe.com/Spry/samples/data_region/JSONDataSetSample.html)
-> - [JSON - Introduction (W3Schools)](https://www.w3schools.com/js/js_json_intro.asp)
-> - [JSON Tutorial (TutorialsPoint)](https://www.tutorialspoint.com/json/index.htm)
+---
 
-## Exemplo
+### 🔹 Requisitos Não Funcionais
 
-## Requisitos Atendidos
-
-As tabelas que se seguem apresentam os requisitos funcionais e não-funcionais que relacionam o escopo do projeto com os artefatos criados:
-
-### Requisitos Funcionais
-
-|ID    | Descrição do Requisito | Responsável | Artefato Criado |
-|------|------------------------|------------|-----------------|
-|RF-001| A aplicação deve permitir que o usuário gerencie suas tarefas | João | index.html |
-|RF-002| A aplicação deve permitir a emissão de um relatório de tarefas realizadas no mês | Ana Paula | cadastro-noticia.html |
-
-## Descrição das estruturas:
-
-## Notícia
-|  **Nome**      | **Tipo**          | **Descrição**                             | **Exemplo**                                    |
-|:--------------:|-------------------|-------------------------------------------|------------------------------------------------|
-| Id             | Numero (Inteiro)  | Identificador único da notícia            | 1                                              |
-| Título         | Texto             | Título da notícia                         | Sistemas de Informação PUC Minas é o melhor                                   |
-| Conteúdo       | Texto             | Conteúdo da notícia                       | Sistemas de Informação da PUC Minas é eleito o melhor curso do Brasil                            |
-| Id do usuário  | Numero (Inteiro)  | Identificador do usuário autor da notícia | 1                                              |
+|ID    | Descrição do Requisito  | Prioridade | 
+|------|-----------------------------------------|----| 
+ | RF-01 | O funcionamento da aplicação deve depender de conexão com a internet. | Baixa | 
+ | RF-02 | A aplicação deve ser hospedada em um servidor na nuvem, contemplando Front-End. | Alta | 
+ | RF-03 | Os dados da aplicação devem ser armazenados na máquina local  | Baixa | 
+ | RF-04 | Acessibilidade: interface inclusiva, com contraste adequado e suporte a leitores de tela.  | Alta | 
+ | RF-05 |Usabilidade: interface intuitiva, permitindo fácil uso sem conhecimento técnico.  | Alta | 
+ | RF-06 | Desempenho - O sistema e responsivo e possui tempos de carregamento rápidos, garantindo uma experiência fluida ao usuário durante a navegação | Média |
+ | RF-07 | Disponibilidade – O sistema deve permanecer disponível para uso na maior parte do tempo, minimizando períodos de indisponibilidade. As manutenções necessárias devem ser previamente programadas e executadas de forma a reduzir ao máximo o impacto para os usuários | Alta |
 
