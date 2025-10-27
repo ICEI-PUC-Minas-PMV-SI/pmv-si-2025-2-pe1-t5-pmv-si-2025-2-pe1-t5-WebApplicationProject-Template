@@ -7,25 +7,38 @@ Visão geral da interação do usuário pelas telas do sistema e protótipo inte
 
 ## User Flow
 
-![Exemplo de UserFlow](img/userflow.jpg)
+![UserFlow](img/userflow_puc.png)
 
-Fluxo de usuário (User Flow) é uma técnica que permite ao desenvolvedor mapear todo fluxo de telas do site ou app. Essa técnica funciona para alinhar os caminhos e as possíveis ações que o usuário pode fazer junto com os membros de sua equipe.
+O fluxo de navegação da aplicação foi pensado para ser direto e fácil de usar, acompanhando o usuário em todas as interações com a biblioteca online. Na página inicial, é possível retomar rapidamente a leitura em andamento, ver recomendações de leitura e acessar as principais seções do sistema. Pelo menu hamburguer, o usuário pode navegar entre Home, Acervo, Expert Reader, Favoritos e Listas, mantendo as funções sempre acessíveis.
 
-> **Links Úteis**:
-> - [User Flow: O Quê É e Como Fazer?](https://medium.com/7bits/fluxo-de-usu%C3%A1rio-user-flow-o-que-%C3%A9-como-fazer-79d965872534)
-> - [User Flow vs Site Maps](http://designr.com.br/sitemap-e-user-flow-quais-as-diferencas-e-quando-usar-cada-um/)
-> - [Top 25 User Flow Tools & Templates for Smooth](https://www.mockplus.com/blog/post/user-flow-tools)
+Ao clicar em um livro, o usuário pode seguir dois caminhos: se já iniciou a leitura, será levado para a última página acessada; se ainda não começou, será direcionado para a página de detalhes, com informações adicionais, recomendações e opções de adicionar o título a listas personalizadas e/ou favoritos. A leitura é contínua e conta com ações práticas, como salvar para ler mais tarde ou incluir em favoritos. O fluxo também permite que o usuário acesse informações sobre o autor e suas obras.
 
+A seção Expert Reader sugere livros de acordo com o perfil do usuário e apresenta os mais bem avaliados por outros leitores. No Acervo, é possível explorar títulos por categorias, enquanto a área de Favoritos e Listas reúne os livros marcados e as listas criadas. 
+
+O userflow foi pensado em garantir simplicidade e boa experiência de navegação ao usuário. Outras funcionalidades podem ser integradas futuramente. 
 
 ## Wireframes
 
-São protótipos usados em design de interface para sugerir a estrutura de um site web e seu relacionamentos entre suas páginas. Um wireframe web é uma ilustração semelhante do layout de elementos fundamentais na interface e é fundamental sempre relacionar cada wireframe com o(s) requisito(s) que ele atende.
+### Home
+![Home](img/wireframe_1.jpg)
 
-### Exemplo
+### Acervo
+![Acervo](img/wireframe_2.jpg)
 
-A tela inicial apresenta um menu lateral com as principais seções do portal, enquanto a navigation bar, ao topo, apresenta informações de envio de imagens ou navegação pela galeria de fotos. A área central apresenta a galeria de fotos na forma de uma grade. Nesta tela, são apresentados os seguintes requisitos
+### Detalhes do Livro
+![Detalhes do Livro](img/wireframe_3.jpg)
 
-![Exemplo de Wireframe](img/wireframe-example.png)
+### Leitura
+![Leitura](img/wireframe_4.jpg)
+
+### Autor
+![Autor](img/wireframe_5.jpg)
+
+### Favoritos e Listas
+![Favoritos e Listas](img/wireframe_6.jpg)
+
+### Expert Reader
+![Expert Reader](img/wireframe_7.jpg)
 
  
 > **Links Úteis**:
